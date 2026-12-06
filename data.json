@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-12-06",
   "restaurants": [
     {
       "id": "1947",
@@ -107,6 +107,56 @@
       "lat": 51.5148,
       "lng": -0.1515,
       "addedAt": "2026-11-22T22:35:17.726Z"
+    },
+    {
+      "id": "black-penny",
+      "name": "The Black Penny",
+      "area": "Southbank",
+      "cuisine": "Brunch",
+      "price": 2,
+      "rating": 7,
+      "items": [
+        {
+          "name": "Flat White",
+          "score": 6,
+          "type": "drink"
+        },
+        {
+          "name": "Polenta Hash",
+          "score": 7,
+          "type": "food"
+        },
+        {
+          "name": "Katak",
+          "score": 6,
+          "type": "food"
+        },
+        {
+          "name": "Red Eggs",
+          "score": 7,
+          "type": "food"
+        },
+        {
+          "name": "Pork Sausage",
+          "score": 8,
+          "type": "food"
+        },
+        {
+          "name": "Hot Chocolate",
+          "score": 6,
+          "type": "drink"
+        }
+      ],
+      "bestDish": "Pork Sausage",
+      "alsoGet": "Polenta Hash",
+      "occasions": [
+        "Brunch"
+      ],
+      "tip": "",
+      "address": "17 Casson Square, Southbank Place, London SE1 7BQ",
+      "lat": 51.5043,
+      "lng": -0.1152,
+      "addedAt": "2026-12-06T15:19:13.701Z"
     },
     {
       "id": "bonzai-lounge",
@@ -803,6 +853,52 @@
       "lat": 51.5362,
       "lng": -0.1034,
       "addedAt": "2026-11-06T15:12:19.458Z"
+    },
+    {
+      "id": "udaya",
+      "name": "Udaya",
+      "area": "East Ham",
+      "cuisine": "Kerala",
+      "price": 2,
+      "rating": 9,
+      "items": [
+        {
+          "name": "Appam",
+          "score": 9,
+          "type": "food"
+        },
+        {
+          "name": "Chicken Korma",
+          "score": 9,
+          "type": "food"
+        },
+        {
+          "name": "Kerala Chicken Curry",
+          "score": 7,
+          "type": "food"
+        },
+        {
+          "name": "Beef Roast",
+          "score": 8,
+          "type": "food"
+        },
+        {
+          "name": "Kingfisher",
+          "score": 7,
+          "type": "drink"
+        }
+      ],
+      "bestDish": "Appam",
+      "alsoGet": "Chicken Korma",
+      "occasions": [
+        "Group",
+        "Dinner"
+      ],
+      "tip": "Must have the Appam with the Chicken Korma (or any Korma as that is closest to a traditional stew)",
+      "address": "105 Katherine Road, East Ham, London E6 1ES",
+      "lat": 51.5372,
+      "lng": 0.0427,
+      "addedAt": "2026-12-06T15:21:10.562Z"
     },
     {
       "id": "uli",
